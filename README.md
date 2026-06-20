@@ -1,4 +1,4 @@
-# RustyLakeRootsFullScreenLauncher
+# RustyLakeRootsFullscreenLauncher
 
 Enable fullscreen mode for Rusty Lake: Roots, which lacks native fullscreen support.
 
